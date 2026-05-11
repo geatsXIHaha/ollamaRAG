@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESTEK AI Assistant</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        /* ===== CSS Variables for Theming ===== */
+        :root {
+            --bg-primary: #1a1a2e;
+            --bg-header: #16213e;
+            --bg-input: #0f3460;
+            --bg-msg-user: #0f3460;
+            --bg-msg-assistant: #16213e;
+            --border-main: #0f3460;
+            --border-accent: #533483;
+            --text-primary: #e0e0e0;
+            --text-secondary: #a0a0a0;
+            --text-accent: #e94560;
+            --text-source: #53cfcf;
+            --bg-suggestion: #16213e;
+            --bg-suggestion-hover: #0f3460;
+            --bg-clear-btn: #333;
+            --bg-clear-hover: #444;
+            --bg-error: #4a1529;
+            --scrollbar-thumb: #533483;
+            --placeholder: #666;
+            --bg-badge: #0f3460;
+        }
+
+        [data-theme="light"] {
+            --bg-primary: #f0f2f5;
+            --bg-header: #ffffff;
+            --bg-input: #ffffff;
+            --bg-msg-user: #0066cc;
+            --bg-msg-assistant: #ffffff;
+            --border-main: #d0d5dd;
+            --border-accent: #0066cc;
+            --text-primary: #1a1a1a;
+            --text-secondary: #666666;
+            --text-accent: #cc0033;
+            --text-source: #0077aa;
+            --bg-suggestion: #ffffff;
+            --bg-suggestion-hover: #e8f0fe;
+            --bg-clear-btn: #e0e0e0;
+            --bg-clear-hover: #ccc;
+            --bg-error: #fff0f0;
+            --scrollbar-thumb: #bbb;
+            --placeholder: #999;
+            --bg-badge: #e8f0fe;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        /* Header */
+        .header {
+            background: var(--bg-header);
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--border-main);
+            flex-shrink: 0;
+            transition: background 0.3s;
+        }
+        .header h1 {
+            font-size: 1.2rem;
+            color: var(--text-accent);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .header-controls {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .header select {
+            background: var(--bg-input);
+            color: var(--text-primary);
+            border: 1px solid var(--border-accent);
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: background 0.3s, color 0.3s;
+        }
+        .rag-toggle {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+        .rag-toggle input[type="checkbox"] {
+            accent-color: var(--text-accent);
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+        }
+        .rag-badge {
+            background: var(--bg-badge);
+            color: var(--text-source);
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+        }
+
+        /* Theme toggle */
+        .theme-btn {
+            background: none;
+            border: 1px solid var(--border-main);
+            color: var(--text-primary);
+            padding: 6px 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            line-height: 1;
+            transition: background 0.2s;
+        }
+        .theme-btn:hover {
+            background: var(--bg-suggestion-hover);
+        }
+
+        /* Chat Area */
+        .chat-container {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .chat-container::-webkit-scrollbar {
+            width: 6px;
+        }
+        .chat-container::-webkit-scrollbar-thumb {
+            background: var(--scrollbar-thumb);
+            border-radius: 3px;
+        }
+
+        .message {
+            max-width: 80%;
+            padding: 12px 16px;
+            border-radius: 12px;
+            line-height: 1.5;
+            font-size: 0.95rem;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            transition: background 0.3s;
+        }
+        .message.user {
+            align-self: flex-end;
+            background: var(--bg-msg-user);
+            color: #fff;
+            border-bottom-right-radius: 4px;
+        }
+        .message.assistant {
+            align-self: flex-start;
+            background: var(--bg-msg-assistant);
+            color: var(--text-primary);
+            border: 1px solid var(--border-main);
+            border-bottom-left-radius: 4px;
+        }
+        .message.assistant .sources {
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px solid var(--border-main);
+            font-size: 0.8rem;
+            color: var(--text-source);
+        }
+        .message.error {
+            align-self: center;
+            background: var(--bg-error);
+            color: var(--text-accent);
+            border: 1px solid var(--text-accent);
+        }
+
+        .typing-indicator {
+            align-self: flex-start;
+            color: var(--text-secondary);
+            font-style: italic;
+            font-size: 0.85rem;
+            padding: 8px 16px;
+        }
+        .typing-indicator span {
+            animation: blink 1.2s infinite;
+        }
+        .typing-indicator span:nth-child(2) { animation-delay: 0.2s; }
+        .typing-indicator span:nth-child(3) { animation-delay: 0.4s; }
+        @keyframes blink {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 1; }
+        }
+
+        /* Welcome */
+        .welcome {
+            text-align: center;
+            margin: auto;
+            color: var(--text-secondary);
+        }
+        .welcome h2 {
+            color: var(--text-accent);
+            margin-bottom: 8px;
+            font-size: 1.4rem;
+        }
+        .welcome p {
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+        }
+        .welcome .suggestions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+        }
+        .welcome .suggestion {
+            background: var(--bg-suggestion);
+            border: 1px solid var(--border-main);
+            color: var(--text-primary);
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .welcome .suggestion:hover {
+            background: var(--bg-suggestion-hover);
+            border-color: var(--border-accent);
+        }
+
+        /* Input Area */
+        .input-area {
+            background: var(--bg-header);
+            padding: 16px 24px;
+            border-top: 1px solid var(--border-main);
+            display: flex;
+            gap: 12px;
+            align-items: flex-end;
+            flex-shrink: 0;
+            transition: background 0.3s;
+        }
+        .input-area textarea {
+            flex: 1;
+            background: var(--bg-input);
+            color: var(--text-primary);
+            border: 1px solid var(--border-accent);
+            padding: 12px 16px;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            font-family: inherit;
+            resize: none;
+            min-height: 44px;
+            max-height: 120px;
+            outline: none;
+            transition: border-color 0.2s, background 0.3s, color 0.3s;
+        }
+        .input-area textarea:focus {
+            border-color: var(--text-accent);
+        }
+        .input-area textarea::placeholder {
+            color: var(--placeholder);
+        }
+        .input-area button {
+            background: var(--text-accent);
+            color: #fff;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: background 0.2s;
+            white-space: nowrap;
+        }
+        .input-area button:hover {
+            opacity: 0.85;
+        }
+        .input-area button:disabled {
+            background: #555;
+            cursor: not-allowed;
+        }
+        .clear-btn {
+            background: var(--bg-clear-btn) !important;
+            padding: 12px 16px !important;
+        }
+        .clear-btn:hover {
+            background: var(--bg-clear-hover) !important;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .message { max-width: 90%; }
+            .header { padding: 10px 14px; flex-wrap: wrap; gap: 8px; }
+            .header h1 { font-size: 1rem; }
+            .input-area { padding: 12px; }
+            .welcome .suggestions { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🤖 ESTEK AI Assistant</h1>
+        <div class="header-controls">
+            <div class="rag-toggle">
+                <input type="checkbox" id="ragToggle" checked>
+                <label for="ragToggle">Company Knowledge</label>
+                <span class="rag-badge" id="ragBadge">{{ rag_chunks }} chunks</span>
+            </div>
+            <select id="modelSelect">
+                {% for model in models %}
+                <option value="{{ model }}" {% if model == default_model %}selected{% endif %}>{{ model }}</option>
+                {% endfor %}
+            </select>
+            <button class="theme-btn" id="themeToggle" onclick="toggleTheme()" title="Toggle light/dark theme">🌙</button>
+        </div>
+    </div>
+
+    <div class="chat-container" id="chatContainer">
+        <div class="welcome" id="welcome">
+            <h2>Welcome to ESTEK Assistant</h2>
+            <p>Ask anything about ESTEK products, services, and company information.</p>
+            <div class="suggestions">
+                <div class="suggestion" onclick="askSuggestion(this)">What products does ESTEK sell?</div>
+                <div class="suggestion" onclick="askSuggestion(this)">Which machines handle 300mm wafers?</div>
+                <div class="suggestion" onclick="askSuggestion(this)">What are the specs of the UDM100?</div>
+                <div class="suggestion" onclick="askSuggestion(this)">How can I contact ESTEK?</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="input-area">
+        <textarea id="messageInput" placeholder="Ask about ESTEK products, specs, services..." rows="1"
+                  onkeydown="handleKeyDown(event)"></textarea>
+        <button id="sendBtn" onclick="sendMessage()">Send</button>
+        <button class="clear-btn" onclick="clearChat()" title="Clear chat">🗑️</button>
+    </div>
+
+    <script>
+        const chatContainer = document.getElementById('chatContainer');
+        const messageInput = document.getElementById('messageInput');
+        const sendBtn = document.getElementById('sendBtn');
+        const welcome = document.getElementById('welcome');
+        
+        let chatHistory = [];
+        let isStreaming = false;
+
+        // ===== Theme Toggle =====
+        function toggleTheme() {
+            const html = document.documentElement;
+            const btn = document.getElementById('themeToggle');
+            if (html.getAttribute('data-theme') === 'light') {
+                html.removeAttribute('data-theme');
+                btn.textContent = '🌙';
+                localStorage.setItem('estekTheme', 'dark');
+            } else {
+                html.setAttribute('data-theme', 'light');
+                btn.textContent = '☀️';
+                localStorage.setItem('estekTheme', 'light');
+            }
+        }
+        // Load saved theme
+        (function() {
+            const saved = localStorage.getItem('estekTheme');
+            if (saved === 'light') {
+                document.documentElement.setAttribute('data-theme', 'light');
+                document.getElementById('themeToggle').textContent = '☀️';
+            }
+        })();
+
+        // Auto-resize textarea
+        messageInput.addEventListener('input', function() {
+            this.style.height = 'auto';
+            this.style.height = Math.min(this.scrollHeight, 120) + 'px';
+        });
+
+        function handleKeyDown(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendMessage();
+            }
+        }
+
+        function askSuggestion(el) {
+            messageInput.value = el.textContent;
+            sendMessage();
+        }
+
+        function addMessage(role, content, sources) {
+            if (welcome) welcome.style.display = 'none';
+            
+            const div = document.createElement('div');
+            div.className = `message ${role}`;
+            div.textContent = content;
+            
+            if (sources && sources.length > 0) {
+                const srcDiv = document.createElement('div');
+                srcDiv.className = 'sources';
+                srcDiv.textContent = '📄 Sources: ' + sources.join(', ');
+                div.appendChild(srcDiv);
+            }
+            
+            chatContainer.appendChild(div);
+            chatContainer.scrollTop = chatContainer.scrollHeight;
+            return div;
+        }
+
+        function showTyping() {
+            const div = document.createElement('div');
+            div.className = 'typing-indicator';
+            div.id = 'typingIndicator';
+            div.innerHTML = 'Thinking<span>.</span><span>.</span><span>.</span>';
+            chatContainer.appendChild(div);
+            chatContainer.scrollTop = chatContainer.scrollHeight;
+        }
+
+        function removeTyping() {
+            const el = document.getElementById('typingIndicator');
+            if (el) el.remove();
+        }
+
+        async function sendMessage() {
+            const message = messageInput.value.trim();
+            if (!message || isStreaming) return;
+
+            isStreaming = true;
+            sendBtn.disabled = true;
+
+            addMessage('user', message);
+            chatHistory.push({ role: 'user', content: message });
+            
+            messageInput.value = '';
+            messageInput.style.height = 'auto';
+
+            showTyping();
+
+            try {
+                const model = document.getElementById('modelSelect').value;
+                const useRag = document.getElementById('ragToggle').checked;
+
+                const response = await fetch('/api/chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        message: message,
+                        model: model,
+                        use_rag: useRag,
+                        history: chatHistory.slice(-20)
+                    })
+                });
+
+                removeTyping();
+
+                const assistantDiv = addMessage('assistant', '');
+                let fullResponse = '';
+                let sources = [];
+
+                const reader = response.body.getReader();
+                const decoder = new TextDecoder();
+
+                while (true) {
+                    const { done, value } = await reader.read();
+                    if (done) break;
+
+                    const text = decoder.decode(value, { stream: true });
+                    const lines = text.split('\n');
+
+                    for (const line of lines) {
+                        if (line.startsWith('data: ')) {
+                            const data = line.slice(6);
+                            if (data === '[DONE]') continue;
+                            
+                            try {
+                                const parsed = JSON.parse(data);
+                                if (parsed.content) {
+                                    fullResponse += parsed.content;
+                                    assistantDiv.textContent = fullResponse;
+                                    chatContainer.scrollTop = chatContainer.scrollHeight;
+                                }
+                                if (parsed.sources) {
+                                    sources = parsed.sources;
+                                }
+                                if (parsed.error) {
+                                    assistantDiv.className = 'message error';
+                                    assistantDiv.textContent = 'Error: ' + parsed.error;
+                                }
+                            } catch (e) {}
+                        }
+                    }
+                }
+
+                if (sources.length > 0) {
+                    const srcDiv = document.createElement('div');
+                    srcDiv.className = 'sources';
+                    srcDiv.textContent = '📄 Sources: ' + sources.join(', ');
+                    assistantDiv.appendChild(srcDiv);
+                }
+
+                chatHistory.push({ role: 'assistant', content: fullResponse });
+
+            } catch (error) {
+                removeTyping();
+                addMessage('error', 'Connection error: ' + error.message);
+            }
+
+            isStreaming = false;
+            sendBtn.disabled = false;
+            messageInput.focus();
+        }
+
+        function clearChat() {
+            chatHistory = [];
+            chatContainer.innerHTML = '';
+            const w = document.createElement('div');
+            w.className = 'welcome';
+            w.id = 'welcome';
+            w.innerHTML = `
+                <h2>Welcome to ESTEK Assistant</h2>
+                <p>Ask anything about ESTEK products, services, and company information.</p>
+                <div class="suggestions">
+                    <div class="suggestion" onclick="askSuggestion(this)">What products does ESTEK sell?</div>
+                    <div class="suggestion" onclick="askSuggestion(this)">Which machines handle 300mm wafers?</div>
+                    <div class="suggestion" onclick="askSuggestion(this)">What are the specs of the UDM100?</div>
+                    <div class="suggestion" onclick="askSuggestion(this)">How can I contact ESTEK?</div>
+                </div>`;
+            chatContainer.appendChild(w);
+        }
+
+        messageInput.focus();
+    </script>
+</body>
+</html>

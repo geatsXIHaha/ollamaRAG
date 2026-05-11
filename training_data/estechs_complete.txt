@@ -1,0 +1,409 @@
+### SECTION: Company Overview ###
+
+ESTEK Group - Company Overview
+ESTEK Automation Sdn Bhd (Company Registration: 1167164-T) is an innovative Vision and handling system provider. They are a group of top professionals who have taken the Vision Inspection Technology to the next level. Their own software and technology enable them to perform extremely precise and durable vision inspection for almost any material quickly and cost-effectively. ESTEK is a fast-growing vision company, with a head office in Penang, Malaysia, and a distribution network in Asia Pacific. Their tagline is "Your One Stop Semiconductor Equipment & Material Supplier."
+
+---
+
+ESTEK Group - Mission & Vision
+ESTEK's vision is to be a specialist and an industry leader in Vision Inspection and handling technologies. They aim to be recognised as an innovative solution provider for vision inspection and a reliable partner among customers. Their mission is "Delivering Breakthrough Solutions."
+
+---
+
+ESTEK Group - Quality Commitment (Why Estek Group?)
+ESTEK Group is committed to exceed customers' quality expectations through complete understanding of their requirements. ESTEK Group's quality management system ensures that their products meet or exceed customers specifications on quality and reliability for all industries and markets. Their employees are dedicated to a zero excursion, zero defect mission in all aspects of product realization and business processes. Third party certifications validate their robustness. Their motto: "Customer First, Quality Always."
+
+---
+
+ESTEK Group - Effective Solutions
+ESTEK always provides reliable and sustainable services. That is their pledge to customers. They offer comprehensive solutions for product traceability that are easy to use. Their solutions can replace traditional manual methods of inspection, with very short payback period. ESTEK brings precision, performance and efficiency to your manufacturing process. Their slogan: "Superior Performance, Excellent Quality."
+
+---
+
+ESTEK Group - Our Technology
+Throughout the years, ESTEK has developed their own technology and equipment to serve customers better. Their core strengths are Strength, Performance, and Innovation.
+
+---
+
+ESTEK Group - Contact Information
+Company Name: ESTEK AUTOMATION SDN BHD (1167164-T)
+Address: Lot PT6055, Jalan Cassia Selatan 6/5, Taman Perindustrian Batu Kawan, Mukim 13, Batu Kawan, 14110 Simpang Ampat, Pulau Pinang, Malaysia.
+Phone: +604-637 1162 / +604-637 1163
+Email: sales@estechs.com
+Website: https://estechs.com/
+Facebook: https://www.facebook.com/Estek-Group-1907802612795899/
+LinkedIn: https://www.linkedin.com/company/30904724
+Google Maps: Search "Estek Automation Sdn. Bhd. (Batu Kawan)"
+
+---
+
+ESTEK Group - Careers
+ESTEK is currently hiring for the following positions. If interested, send resume to lyteh@estechs.com:
+1. Senior Mechanical Engineer
+2. Assistant Electrical Engineer
+3. Wiring Assembly Technician
+4. Finance Manager
+
+---
+
+### SECTION: Core Business ###
+
+ESTEK Group - Core Business Areas
+ESTEK operates in four core business areas:
+1. Artificial Intelligence - Applications: Process Optimization, Deep OCR, Quality Control
+2. Photonics - Applications: Lens, Prism, AR, VR, Photomask
+3. AOI (Automated Optical Inspection) - Applications: CMOS, IGBT, Wafer, Substrate, LED, Lead Frame
+4. Die Sort - Applications: SC, CW, WLCSP, LED, Si, GaN, GaAs, BGA, MLP, SON, QFN, DFN
+
+ESTEK also supplies all sorts of ESD (Electrostatic Discharge) related products and services.
+
+---
+
+### SECTION: Automation Equipment Products ###
+
+ESTEK Automation Equipment - Product Lineup
+ESTEK offers the following automation equipment (machines):
+1. EDS15 - Wafer to Wafer Die Sort
+2. EWS100 - Advanced Optical Inspection for Semiconductor Industry
+3. UDM100 - De-panelling System Smart Solution for Semicon Packaging
+4. TS201 - Turret-Based Test Handler
+5. EWS300 - Microscopic Wafer Inspection
+6. ELS 3600 - Lens Sorter & Inspection System
+7. EMS 10 - Multi Carrier Die Sorter
+8. ETS 5000 - Tray to Tray Inspection System
+
+---
+
+UDM100 - De-panelling System
+The UDM100 is a de-panelling system and a smart solution for semiconductor packaging.
+
+Description: ESTEK offers solutions for the entire spectrum of integrated circuit depaneling operations. Their product range focuses on modern processes in electronic component production. The depaneling system from ESTEK provides a high-performance depaneling process which utilises ultrasonic technique for separating electronic components from wafer tape. The technique and principles used are fast, reliable, and low-stress, and ensure maximum productivity and quality.
+
+Technical Specifications:
+- Dimensions (W x D x H): 1500 x 1000 x 2000mm
+- Weight (Net): 1000kg
+- ESD Material: YES
+- ESD Air Circulation: YES
+- Canister Size: 1.5" width & 3" width
+- Voltage: 240VAC Single Phase
+- Frequency: 50/60 Hz
+- Power Consumption: 2.4KVA
+- Operating Temperature: 20 ~ 30°C
+- Humidity: 18 ~ 70% RH Non-Condensing
+- CDA (Compressed Dry Air): 6 Bar 200L/M
+- Wafer Ring Size: 8" and 12"
+- Ring Handling: Gripper
+- Conversion Time (Standard): 5 minutes
+
+Product Page: https://estechs.com/?page_id=478
+
+---
+
+EWS300 - Microscopic Wafer Inspection System
+The EWS300 is a microscopic inspection system developed by ESTEK.
+
+Description: With years of research and development, the EWS300 was developed based on a decade of experience in the automation process, resulting in the development of their state-of-the-art product, with groundbreaking features that bring the product to a new level of simplicity, reliability and speed for automatic optical inspection solution.
+
+Technical Specifications:
+- Wafer Handling: Twin Arms Wafer Robot with Slot Sensor (Mapping)
+- Wafer Ring Size: 8" and 12"
+- Wafer Cassettes: Standard Cassettes - Entegris, Empak or Fluoroware (FOUP Optional)
+- Conversion Time (Standard): 5 minutes
+- Output Data: Wafer Map, SPC Analysis Report, KLARF
+- Factory Automation: SECS/GEM compatible
+- Inspection Type: Macro Defect Inspection, Microscopic Wafer Inspection
+
+Product Page: https://estechs.com/?page_id=1359
+
+---
+
+EDS15 - Wafer to Wafer Die Sorter
+The EDS15 is a fully automated and high speed die sorter developed by ESTEK.
+
+Description: The EDS15 can handle any wafer sizes up to 300mm and can reconstruct wafers to different output form factors. It is used for wafer to wafer sorting application with turret pick and place mechanism. The Die Sorter EDS15 offers ultimate performance with versatility, flexibility and can handle the most challenging application for die sorting.
+
+Key Features:
+- Handles wafer sizes up to 300mm
+- Machine throughput up to 20,000 UPH (Units Per Hour)
+- Ability to handle die size of 04×02 mm or larger
+- SideWall Inspection capability with ESTEK proprietary special design lighting
+
+Product Page: https://estechs.com/?page_id=474
+
+---
+
+EWS100 - Advanced Optical Inspection System
+The EWS100 is a wafer inspection platform that leverages on ESTEK's innovative Vision Technology.
+
+Description: The EWS100 delivers high-throughput and precision wafer-level and tile inspection. Advanced motion coupled with their vision systems provides dramatically improved positioning and alignment capability. User-friendly software improves efficiency and provides compatibility. ESTEK provides dedicated inspection solutions to address the special requirements for LED manufacturing process.
+
+Product Page: https://estechs.com/?page_id=476
+
+---
+
+TS201 - Turret-Based Test Handler
+The TS201 is a turret-based test handler developed by ESTEK.
+
+Description: ESTEK offers turret-based Vision Inspection and back-end finishing process equipment for LED, ICs and discrete components to the semiconductor industry. The technology and innovation used in ESTEK products is the best solution with high modularity and high value return to customers.
+
+Product Page: https://estechs.com/?page_id=1146
+
+---
+
+ELS 3600 - Lens Sorter & Inspection System
+The ELS 3600 is a lens inspection system developed by ESTEK.
+
+Description: The ELS3600 is a lens inspection system which is incorporated with a high-performance camera, an image processor coupled with ESTEK's proprietary vision software to solve complex inspection needs for lenses.
+
+Product Page: https://estechs.com/?page_id=1507
+
+---
+
+EMS 10 - Multi Carrier Die Sorter
+The EMS 10 is a multi carrier die sorter developed by ESTEK.
+
+Description: The EMS 10 is a fully automated and high-speed die sorter. It can handle any wafer sizes up to 300mm. It is configurable for multiple carriers: Wafer frame 300mm wafer, JEDEC tray, Waffle/Gel Pack, Grip Ring and Tape & Reel.
+
+Machine Footprint:
+- Width: 2300mm
+- Depth without TNR: 1800mm
+- Height without HEPA & Tower Light: 1850mm
+- Depth with TNR: 2500mm
+- Height with HEPA: 2200mm
+
+Product Page: https://estechs.com/?page_id=1519
+
+---
+
+ETS 5000 - Tray to Tray Inspection System
+The ETS 5000 is a tray to tray inspection system developed by ESTEK.
+
+Description: The ETS 5000 is a fully automated high accuracy linear pick and place sorter for different output trays, including JEDEC, soft, special/customized trays with precise vision inspection capability. The system is designed to handle sophisticated packages (i.e. CMOS sensor and special packages). With the above capabilities, the system can perform on-the-fly alignment during pick and place operation.
+
+Product Page: https://estechs.com/?page_id=1526
+
+---
+
+### SECTION: Material Solutions ###
+
+ESTEK Material Solutions - Overview
+ESTEK offers comprehensive material solutions for semiconductor manufacturing, organized into 5 categories:
+1. Functional Film - FAM Release Film, ETFE Releasing Film, PI Tape/QFN Back Tape/Coverlay Tape, Semiconductor Wafer Tape, High Temp Tape
+2. Chemical Solutions - Clean Dice, Laser Sawing Solutions, Flux Cleaner, Slurry Solutions
+3. Pick Up Tool & O-Ring - Rubber Pick up tools for various pick & place machines
+4. Thermal Sheet Material - Thermal Spread Sheet, Double Side Thermal Tape
+5. Test Division - SRC Silicone Rubber Contact 'GF' Socket, Stamped Spring Probe, Wafer Probe Pin
+
+Material Solutions Page: https://estechs.com/?page_id=198
+
+---
+
+FAM (Film Assist Molding) Release Film
+FAM Release Film is a functional film product offered by ESTEK under their Material Solutions category.
+
+Specifications:
+- Material: PET (38/50um) with adhesive layer (customized)
+- Molding Temperature: 170 – 220°C
+- Suitable for: Cu/NiPd leadframe
+- Compatible Molding Machines: TOWA, BOSCHMAN, YAMADA, FICO
+- Business Segment: QFN molding
+
+Product Page: http://estechs.com/?page_id=701
+
+---
+
+ETFE Releasing Film
+ETFE Releasing Film is a functional film product offered by ESTEK under their Material Solutions category.
+
+Specifications:
+- Available in 50um/75um/100um/125um in matte/glossy surface
+- Molding Temperature: 110 – 260°C
+- Elongation strength up to > 200%
+- Compatible Molding Machines: TOWA, Boschman, FICO, ASM, YAMADA
+- Business Segment: LED package, QFN, PQFN, BGA Molding
+
+Product Page: http://estechs.com/?page_id=867
+
+---
+
+PI Tape / QFN Back Tape / Coverlay Tape
+PI Tape (also known as QFN back tape or Coverlay tape) is a functional film product offered by ESTEK under their Material Solutions category.
+
+Specifications:
+- Material: Polyimide film (25um) with customized adhesive layer
+- Available types: Pre WB (Wire Bond) / Post WB available
+- Molding Temperature: 170-260°C
+- Pre tape machine compatibility: ASM, Hanmi, Daiichi
+- Business Segment: QFN molding, FPC heat protection
+
+Product Page: http://estechs.com/?page_id=876
+
+---
+
+Semiconductor Wafer Tape
+Semiconductor Wafer Tape is a functional film product offered by ESTEK under their Material Solutions category. It comes in three types:
+
+i.) Back Grinding Tape (under development):
+- Base Film: PO
+- Adhesive: Acrylic type
+- Available in UV/Non UV type
+
+ii.) Dicing Tape:
+- Wafer/Package Dicing Tape
+- Base Film: PVC/PO/PET
+- Adhesive: Acrylic type
+- Available in UV/Non UV type
+
+iii.) Die Attach Tape / DAF (under development):
+- Base Film: PO
+- Adhesive: Acrylic type
+- Application: Die to Die, Die to LF (Leadframe), Die to Substrate
+
+Note: Back Grinding Tape and Die Attach Tape (DAF) are currently under development.
+
+Product Page: http://estechs.com/?page_id=880
+
+---
+
+High Temp Tape
+High Temp Tape is a functional film product offered by ESTEK under their Material Solutions category.
+
+Specifications:
+- Material: PTFE film with high-temperature pressure-sensitive adhesive
+- Benefit: Able to reduce NSOL/NSOP when WB (Wire Bonding) process
+- Working Temperature: 170 ~ 260°C
+- Business Segment: Semiconductor - Wire Bonder Machine
+
+Product Page: http://estechs.com/?page_id=887
+
+---
+
+Clean Dice
+Clean Dice is a chemical solution product offered by ESTEK under their Material Solutions category.
+
+Description: Clean Dice is a surfactant additive mixed along with DI water to improve lubricity, cooling effect and easy removal of particles and corrosion for wafer dicing process.
+
+Packaging: 5 liter/bottle
+
+Product Page: http://estechs.com/?page_id=893
+
+---
+
+Laser Sawing Solutions
+Laser Sawing Solutions is a chemical solution product offered by ESTEK under their Material Solutions category.
+
+Description: Fully water soluble solutions which can reduce the heating and burning during laser cutting process. It improves particle removal and provides excellent cooling ability during laser cutting.
+
+Packaging: 1 Gallon/bottle
+
+Product Page: http://estechs.com/?page_id=896
+
+---
+
+Flux Cleaner
+Flux Cleaner is a chemical solution product offered by ESTEK under their Material Solutions category.
+
+Description: 100% water soluble solutions which can remove immediately oily compounds and dirty substances on wafer. Can be directly rinsed with water after process without additional organic solvents.
+
+Product Page: http://estechs.com/?page_id=900
+
+---
+
+Slurry Solutions
+Slurry Solutions is a chemical solution product offered by ESTEK under their Material Solutions category.
+
+Description: Specialized formula to provide a better polishing result. Improves lubricity as well as cooling during the polishing process. Suitable for wet polishing type process.
+
+Product Page: http://estechs.com/?page_id=902
+
+---
+
+Rubber Pick Up Tool
+Rubber Pick Up Tool is a product offered by ESTEK under the Pick Up Tool & O-Ring category in their Material Solutions.
+
+Description: Suitable for various types of pick & place machines.
+
+Available pick-up types:
+- Rubber tip
+- Suction cup
+- Singulation tip
+- Sponge tip
+
+Available shapes: Round, Square, Rectangle
+
+Product Page: http://estechs.com/?page_id=724
+
+---
+
+Thermal Spread Sheet
+Thermal Spread Sheet is a product offered by ESTEK under the Thermal Sheet Material category in their Material Solutions.
+
+Features:
+- Higher thermal conductivity compared to market thermal paste/thermal pad
+- Comparable thermal conductivity with graphite sheet
+- Low cost compared to current thermal paste/pad/graphite
+
+Applications: Panel TV (LED/OLED), laptops, cell phone, LED lighting
+
+Product Page: http://estechs.com/?page_id=729
+
+---
+
+Double Side Thermal Tape
+Double Side Thermal Tape is a product offered by ESTEK under the Thermal Sheet Material category in their Material Solutions.
+
+Description: Can resolve thermal issues where conventional manufacturing uses sponge as an option (which is not green environment friendly). Has high adhesive strength and excellent heat spread ability to protect electric devices.
+
+Characteristics:
+1. Excellent heat spread ability (Thermal image reduced 15% heat – 80°C to 68°C)
+2. Highest Flame resistance (Level V0)
+3. High adhesion: 1500g/25mm
+4. RoHS compliant
+5. REACH compliant
+
+Applications: Panel TV (LED/OLED), laptops, cell phone, LED lighting
+
+Product Page: http://estechs.com/?page_id=733
+
+---
+
+SRC Silicone Rubber Contact 'GF' Socket
+The SRC Silicone Rubber Contact 'GF' Socket is a test division product offered by ESTEK under their Material Solutions category.
+
+Features:
+1. Drop-in Replacement for Johnstech's S-type or (MJC) socket
+2. Excellent replacement for POGO socket
+3. Productivity Target: Better than JTI/MJC Socket - Setup time 30%~60% shorter, Downtime 20%~40% reduction, Reduced cleaning frequency
+4. Test Yield Target: Better compared with JTI/MJC Socket - Improved O/S failure rate and overall test yield
+5. Socket cost Target: Significant cost reduction compared with current usage (total cost in a year)
+6. Applicable for QFN, QFP, MLF, TSOP packages
+7. Easy cleaning method (no metal brush/laser cleaning required)
+
+Technical Details: Contact area of ground is dramatically increased by applying SRC silicon rubber contactor which provides not only large area contact but also better secure/stable contact capability at both DUT and PCB interface by its elastic characteristic. SRC ground block height is lower than metal ground block height, which provides better RF performance.
+
+Product Page: http://estechs.com/?page_id=715
+
+---
+
+Stamped Spring Probe (HPSP)
+The Stamped Spring Probe (also called HPSP - High Performance Stamped Probe) is a test division product offered by ESTEK under their Material Solutions category.
+
+Features:
+- Stable signal path by pinched sliding
+- Enabling short length of 1.25mm, good for high speed application
+- Enabling small diameter, good for finer pitch as small as 0.15mm pitch
+- High current carrying: 4.5 Amps in 0.4mm pitch (9 Amps for GND pin)
+- 0.8mm traveling in 3.3mm length
+- Progressive stamping enables low cost
+- Enables One Piece Housing Socket
+
+Product Page: http://estechs.com/?page_id=915
+
+---
+
+Wafer Probe Pin
+The Wafer Probe Pin is a test division product offered by ESTEK under their Material Solutions category.
+
+Description: A Probe Card is an interface between an electronic test system and a semiconductor wafer, providing an electrical path between the test system and the wafer. It can be classified into several types.
+
+Product Page: http://estechs.com/?page_id=920
